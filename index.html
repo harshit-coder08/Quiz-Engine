@@ -8,5 +8,44 @@
 </head>
 <body>
     <h1>Quiz Engine</h1>
+    <div class = "dashboard">
+        <div>
+            <h2>Score</h2>
+            <p id="score">0</p>
+        </div>
+
+        <div>
+            <h2>Question Number</h2>
+            <p id="question-number">1</p>
+        </div>
+    </div>
+    <div class = "question" id="question"></div>
+
+    <form id="main-form">
+        <fieldset>
+            <div>
+                <input type ="radio" id="option-a" name="option" value="0" />
+                <label for="option-a" id="label-a"></label>
+            </div>
+            <div>
+                <input type="radio" id="option-b" name="option" value="1" />
+                <label for="option-b" id="label-b"></label>
+            </div>
+            <div>
+                <input type="radio" id="option-c" name="option" value="2" />
+                <label for="option-c" id="label-c"></label>
+            </div>
+            <div>
+                <input type="radio" id="option-d" name="option" value="3" />
+                <label for="option-d" id="label-d"></label>
+            </div>
+
+            <p id="result"></p>
+            <button type="button" id="next-btn">Next</button>
+        </fieldset>
+    </form>
+
+    <button type="button" id="restart">Restart</button>
+
 </body>
 </html>
